@@ -1,0 +1,21 @@
+record_id,crossing_name,zone,observation_date,train_movements_24h,peak_train_movements_hour,road_traffic_vehicles_hour,crossing_visibility_pct,night_visibility_pct,warning_system_coverage_pct,barrier_coverage_pct,surface_condition_pct,weather_risk_pct,fog_frequency_pct,historical_incidents_12m,near_miss_reports_30d,speeding_signal_pct,pedestrian_volume_hour,lighting_coverage_pct,response_readiness_pct,data_completeness_pct,crossing_type
+RC-001,Central Gate Crossing,Central,2026-01-05,72,7,480,94,89,96,92,95,22,12,0,1,18,35,91,96,98,Barriered
+RC-002,River Junction East,East,2026-01-14,118,10,740,82,74,83,79,91,34,21,1,3,31,61,76,88,94,Barriered
+RC-003,Industrial Yard Crossing,West,2026-01-24,146,15,1020,68,55,66,58,84,47,33,3,7,58,82,61,72,88,Unbarriered
+RC-004,School Road Crossing,North,2026-02-03,88,8,610,89,84,91,87,93,29,16,0,2,27,108,86,94,97,Barriered
+RC-005,Market Lane Crossing,South,2026-02-12,134,12,1160,71,62,74,63,86,42,28,2,6,67,154,69,78,90,Unbarriered
+RC-006,Forest Freight Crossing,West,2026-02-22,156,16,680,76,63,78,69,89,51,39,4,9,44,47,65,70,86,Unbarriered
+RC-007,Lakeside Passenger Gate,East,2026-03-04,104,9,530,91,84,93,88,94,27,14,0,1,22,39,89,96,99,Barriered
+RC-008,Station Approach Crossing,Central,2026-03-15,132,13,940,78,68,81,74,88,38,24,1,5,49,126,73,84,92,Barriered
+RC-009,Canal Road Crossing,South,2026-03-27,148,14,1110,65,57,69,55,82,49,36,3,8,72,93,58,71,83,Unbarriered
+RC-010,Warehouse Link Crossing,North,2026-04-08,174,17,1260,58,49,61,47,79,58,44,5,11,79,71,52,63,79,Unbarriered
+RC-011,Temple Road Crossing,East,2026-04-19,92,8,790,84,75,88,83,92,31,19,1,2,35,88,81,91,95,Barriered
+RC-012,Suburban West Crossing,West,2026-05-01,116,11,850,73,64,76,68,87,39,25,2,4,53,66,70,82,90,Barriered
+RC-013,Port Access Crossing,South,2026-05-12,168,17,1330,54,42,57,42,76,61,46,6,12,84,58,45,55,73,Unbarriered
+RC-014,Greenway Crossing,North,2026-05-24,76,7,450,95,91,97,94,97,18,9,0,1,14,29,95,98,100,Barriered
+RC-015,Outer Freight Loop,Central,2026-06-04,162,15,1080,62,51,64,51,81,54,41,4,10,76,52,49,60,78,Unbarriered
+RC-016,Depot Service Crossing,West,2026-06-16,138,13,920,69,58,71,60,84,46,35,2,7,65,44,63,74,86,Unbarriered
+RC-017,Ring Road Crossing,East,2026-06-28,154,16,1210,59,46,60,48,78,57,43,5,13,82,119,51,65,75,Unbarriered
+RC-018,Rural Village Crossing,South,2026-07-10,84,8,570,86,79,90,85,94,26,15,1,2,24,71,84,92,96,Barriered
+RC-019,Hill Road Crossing,North,2026-07-22,126,12,810,74,66,79,70,88,37,28,2,5,55,59,72,86,91,Barriered
+RC-020,Express Connector Crossing,Central,2026-08-03,180,18,1390,51,39,55,38,73,66,49,7,15,91,141,42,53,70,Unbarriered
